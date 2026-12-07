@@ -1,0 +1,1658 @@
+{
+  "bin/cat": {
+    "mode": "0o755"
+  },
+  "bin/launchctl": {
+    "mode": "0o755"
+  },
+  "bin/pwd": {
+    "mode": "0o755"
+  },
+  "bin/sleep": {
+    "mode": "0o755"
+  },
+  "bin/stty": {
+    "mode": "0o755"
+  },
+  "bin/date": {
+    "mode": "0o755"
+  },
+  "bin/bash": {
+    "mode": "0o755"
+  },
+  "bin/kill": {
+    "mode": "0o755"
+  },
+  "bin/sh": {
+    "mode": "0o755"
+  },
+  "bin/dd": {
+    "mode": "0o755"
+  },
+  "bin/hostname": {
+    "mode": "0o755"
+  },
+  "bin/rmdir": {
+    "mode": "0o755"
+  },
+  "bin/ls": {
+    "mode": "0o755"
+  },
+  "bin/cp": {
+    "mode": "0o755"
+  },
+  "bin/sync": {
+    "mode": "0o755"
+  },
+  "bin/chmod": {
+    "mode": "0o755"
+  },
+  "private/etc/ssl": {
+    "mode": "0o644"
+  },
+  "private/etc/dropbear/dropbear_dss_host_key": {
+    "mode": "0o755"
+  },
+  "private/etc/dropbear/dropbear_rsa_host_key": {
+    "mode": "0o755"
+  },
+  "private/etc/dropbear/dropbear_ecdsa_host_key": {
+    "mode": "0o755"
+  },
+  "private/etc/ssh/ssh_host_rsa_key": {
+    "mode": "0o711"
+  },
+  "private/etc/ssh/ssh_host_dsa_key.pub": {
+    "mode": "0o755"
+  },
+  "private/etc/ssh/sshd_config": {
+    "mode": "0o755"
+  },
+  "private/etc/ssh/ssh_config": {
+    "mode": "0o755"
+  },
+  "private/etc/ssh/ssh_host_dsa_key": {
+    "mode": "0o711"
+  },
+  "private/etc/ssh/ssh_host_rsa_key.pub": {
+    "mode": "0o755"
+  },
+  "private/etc/ssh/moduli": {
+    "mode": "0o755"
+  },
+  "private/etc/profile": {
+    "mode": "0o755"
+  },
+  "private/etc/apt/sources.list.d/cydia.list": {
+    "mode": "0o644"
+  },
+  "private/etc/apt/sources.list.d/saurik.list": {
+    "mode": "0o644"
+  },
+  "private/etc/apt/trusted.gpg.d/zodttd.gpg": {
+    "mode": "0o644"
+  },
+  "private/etc/apt/trusted.gpg.d/bigboss.gpg": {
+    "mode": "0o644"
+  },
+  "private/etc/apt/trusted.gpg.d/modmyi.gpg": {
+    "mode": "0o644"
+  },
+  "private/etc/apt/trusted.gpg.d/saurik.gpg": {
+    "mode": "0o644"
+  },
+  "private/etc/alternatives/README": {
+    "mode": "0o644"
+  },
+  "sbin/umount": {
+    "mode": "0o755"
+  },
+  "sbin/apfs_deletefs": {
+    "mode": "0o755"
+  },
+  "usr/bin/tee": {
+    "mode": "0o755"
+  },
+  "usr/bin/split": {
+    "mode": "0o755"
+  },
+  "usr/bin/hexdump": {
+    "mode": "0o755"
+  },
+  "usr/bin/lsmp": {
+    "mode": "0o755"
+  },
+  "usr/bin/vm_stat": {
+    "mode": "0o755"
+  },
+  "usr/bin/syslog": {
+    "mode": "0o755"
+  },
+  "usr/bin/img4tool": {
+    "mode": "0o755"
+  },
+  "usr/bin/du": {
+    "mode": "0o755"
+  },
+  "usr/bin/sw_vers": {
+    "mode": "0o755"
+  },
+  "usr/bin/fs_usage": {
+    "mode": "0o755"
+  },
+  "usr/bin/renice": {
+    "mode": "0o755"
+  },
+  "usr/bin/xxd": {
+    "mode": "0o755"
+  },
+  "usr/bin/sc_usage": {
+    "mode": "0o755"
+  },
+  "usr/bin/file": {
+    "mode": "0o755"
+  },
+  "usr/bin/less": {
+    "mode": "0o755"
+  },
+  "usr/bin/touch": {
+    "mode": "0o755"
+  },
+  "usr/bin/sed": {
+    "mode": "0o755"
+  },
+  "usr/bin/nano": {
+    "mode": "0o755"
+  },
+  "usr/bin/tset": {
+    "mode": "0o755"
+  },
+  "usr/bin/seq": {
+    "mode": "0o755"
+  },
+  "usr/bin/uname": {
+    "mode": "0o755"
+  },
+  "usr/bin/reset": {
+    "mode": "0o755"
+  },
+  "usr/bin/sftp": {
+    "mode": "0o755"
+  },
+  "usr/bin/wc": {
+    "mode": "0o755"
+  },
+  "usr/bin/gzip": {
+    "mode": "0o755"
+  },
+  "usr/bin/printf": {
+    "mode": "0o755"
+  },
+  "usr/bin/ldid2": {
+    "mode": "0o755"
+  },
+  "usr/bin/tail": {
+    "mode": "0o755"
+  },
+  "usr/bin/grep": {
+    "mode": "0o755"
+  },
+  "usr/bin/script": {
+    "mode": "0o755"
+  },
+  "usr/bin/more": {
+    "mode": "0o755"
+  },
+  "usr/bin/time": {
+    "mode": "0o755"
+  },
+  "usr/bin/plconvert": {
+    "mode": "0o755"
+  },
+  "usr/bin/head": {
+    "mode": "0o755"
+  },
+  "usr/bin/clear": {
+    "mode": "0o755"
+  },
+  "usr/bin/killall": {
+    "mode": "0o755"
+  },
+  "usr/bin/stat": {
+    "mode": "0o755"
+  },
+  "usr/bin/img4": {
+    "mode": "0o755"
+  },
+  "usr/bin/sqlite3": {
+    "mode": "0o755"
+  },
+  "usr/bin/screen": {
+    "mode": "0o755"
+  },
+  "usr/bin/arch": {
+    "mode": "0o755"
+  },
+  "usr/bin/cut": {
+    "mode": "0o755"
+  },
+  "usr/bin/xargs": {
+    "mode": "0o755"
+  },
+  "usr/bin/what": {
+    "mode": "0o755"
+  },
+  "usr/bin/ldid": {
+    "mode": "0o755"
+  },
+  "usr/bin/chflags": {
+    "mode": "0o755"
+  },
+  "usr/bin/id": {
+    "mode": "0o755"
+  },
+  "usr/bin/find": {
+    "mode": "0o755"
+  },
+  "usr/bin/scp": {
+    "mode": "0o755"
+  },
+  "usr/bin/binbag": {
+    "mode": "0o644"
+  },
+  "usr/bin/true": {
+    "mode": "0o755"
+  },
+  "usr/bin/hostinfo": {
+    "mode": "0o755"
+  },
+  "usr/bin/mount_filesystems": {
+    "mode": "0o755"
+  },
+  "usr/bin/tar": {
+    "mode": "0o755"
+  },
+  "usr/bin/false": {
+    "mode": "0o755"
+  },
+  "usr/bin/login": {
+    "mode": "0o755"
+  },
+  "usr/bin/which": {
+    "mode": "0o755"
+  },
+  "usr/bin/passwd": {
+    "mode": "0o755"
+  },
+  "usr/bin/snaputil": {
+    "mode": "0o755"
+  },
+  "usr/bin/nohup": {
+    "mode": "0o755"
+  },
+  "usr/bin/rnano": {
+    "mode": "0o755"
+  },
+  "usr/bin/w": {
+    "mode": "0o755"
+  },
+  "usr/bin/gunzip": {
+    "mode": "0o755"
+  },
+  "usr/libexec/sftp-server": {
+    "mode": "0o755"
+  },
+  "usr/sbin/joreg": {
+    "mode": "0o755"
+  },
+  "usr/sbin/ioreg": {
+    "mode": "0o755"
+  },
+  "usr/sbin/sysctl": {
+    "mode": "0o755"
+  },
+  "usr/sbin/netstat": {
+    "mode": "0o755"
+  },
+  "usr/sbin/ltop": {
+    "mode": "0o755"
+  },
+  "usr/sbin/chown": {
+    "mode": "0o755"
+  },
+  "usr/sbin/kextstat": {
+    "mode": "0o755"
+  },
+  "usr/local/bin/wget": {
+    "mode": "0o755"
+  },
+  "usr/local/bin/lsdtrip.arm64": {
+    "mode": "0o755"
+  },
+  "usr/local/bin/dbclient": {
+    "mode": "0o755"
+  },
+  "usr/local/bin/netbottom": {
+    "mode": "0o755"
+  },
+  "usr/local/bin/filemon": {
+    "mode": "0o755"
+  },
+  "usr/local/bin/dropbear": {
+    "mode": "0o755"
+  },
+  "usr/local/bin/shaihulud": {
+    "mode": "0o755"
+  },
+  "usr/local/bin/procexp": {
+    "mode": "0o755"
+  },
+  "usr/local/bin/ssh": {
+    "mode": "0o755"
+  },
+  "usr/local/bin/dropbearkey": {
+    "mode": "0o755"
+  },
+  "usr/local/bin/jlutil": {
+    "mode": "0o755"
+  },
+  "usr/local/bin/restored_external": {
+    "mode": "0o755"
+  },
+  "usr/local/bin/dropbearconvert": {
+    "mode": "0o755"
+  },
+  "usr/local/bin/dropbear.orig": {
+    "mode": "0o755"
+  },
+  "usr/lib/libiosexec.1.dylib": {
+    "mode": "0o644"
+  },
+  "usr/lib/libncurses.6.dylib": {
+    "mode": "0o755"
+  },
+  "usr/lib/libresolv.9.dylib": {
+    "mode": "0o755"
+  },
+  "usr/lib/libplist-2.0.3.dylib": {
+    "mode": "0o755"
+  },
+  "usr/lib/libimg4tool.0.dylib": {
+    "mode": "0o755"
+  },
+  "usr/lib/libmagic.1.dylib": {
+    "mode": "0o755"
+  },
+  "usr/lib/libncurses.5.dylib": {
+    "mode": "0o755"
+  },
+  "usr/lib/engines-3/padlock.dylib": {
+    "mode": "0o755"
+  },
+  "usr/lib/engines-3/capi.dylib": {
+    "mode": "0o755"
+  },
+  "usr/lib/engines-3/loader_attic.dylib": {
+    "mode": "0o755"
+  },
+  "usr/lib/libncurses.5.4.dylib": {
+    "mode": "0o755"
+  },
+  "usr/lib/libssl.3.dylib": {
+    "mode": "0o755"
+  },
+  "usr/lib/libpanelw.6.dylib": {
+    "mode": "0o755"
+  },
+  "usr/lib/libcrypto.3.dylib": {
+    "mode": "0o755"
+  },
+  "usr/lib/libncurses5.dylib": {
+    "mode": "0o755"
+  },
+  "usr/lib/libncursesw5.dylib": {
+    "mode": "0o755"
+  },
+  "usr/lib/libgeneral.0.dylib": {
+    "mode": "0o755"
+  },
+  "usr/lib/libintl.8.dylib": {
+    "mode": "0o644"
+  },
+  "usr/lib/ossl-modules/legacy.dylib": {
+    "mode": "0o755"
+  },
+  "usr/lib/libmenuw.6.dylib": {
+    "mode": "0o755"
+  },
+  "usr/lib/libncursesw.6.dylib": {
+    "mode": "0o755"
+  },
+  "usr/lib/liblzfse.dylib": {
+    "mode": "0o755"
+  },
+  "usr/lib/libformw.6.dylib": {
+    "mode": "0o755"
+  },
+  "usr/lib/libncursesw.5.dylib": {
+    "mode": "0o755"
+  },
+  "usr/share/misc/magic.mgc": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/sl/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/sk/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/pl/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/vi/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/sq/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/sv/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/ga/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/ms/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/da/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/pt_BR/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/ja/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/it/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/ca/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/zh_TW/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/is/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/cs/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/ru/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/ro/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/zh_CN/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/pt/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/uk/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/sr/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/gl/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/hr/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/hu/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/nl/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/bg/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/nb/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/de/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/ko/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/fi/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/eo/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/id/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/fr/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/es/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/eu/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/locale/tr/LC_MESSAGES/nano.mo": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/asm.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/yaml.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/nftables.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/changelog.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/ocaml.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/ruby.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/json.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/autoconf.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/java.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/cmake.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/debian/debian.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/perl.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/man.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/objc.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/tcl.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/elisp.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/email.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/sh.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/rust.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/groff.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/awk.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/html.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/extra/spec.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/extra/haskell.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/extra/ada.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/extra/povray.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/extra/fortran.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/go.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/guile.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/php.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/xml.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/sql.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/texinfo.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/nanohelp.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/nanorc.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/lua.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/c.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/default.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/makefile.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/python.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/javascript.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/css.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/patch.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/markdown.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/tex.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/nano/po.nanorc": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/r/rxvt-xpm": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/r/rxvt-16color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/r/rxvt-cygwin-native": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/r/rxvt-88color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/r/rxvt-cygwin": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/r/rxvt": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/r/rxvt-color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/r/rxvt-256color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/r/rxvt-basic": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/r/rxvt+pcfkeys": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/u/unknown": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/g/gnome-2012": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/g/gnome+pcfkeys": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/g/gnome-rh72": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/g/gnome-rh80": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/g/gnome-fc5": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/g/gnome": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/g/gnome-2007": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/g/gnome-2008": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/g/gnome-256color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/g/gnome-rh90": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/g/gnome-rh62": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/t/tmux-256color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/t/tmux": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/t/tmux-direct": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.minitel1b-nb": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen-16color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/sun-17": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.putty": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/sun": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.konsole-256color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.putty-m1": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen-16color-bce-s": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen-256color-bce": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.putty-m1b": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/sun-cgsix": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.konsole": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.rxvt": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/sun-type4": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.linux-m1b": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/sun-e-s": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.gnome": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.xterm-r6": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/sun-c": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.vte": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.minitel1-nb": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen-bce.gnome": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.linux-m2": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen-w": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.xterm-xfree86": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/sun-e": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.mlterm-256color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen-bce.rxvt": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/sun-34": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.minitel1b": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen-16color-s": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen-bce.xterm-new": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.linux": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/sun-12": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen-256color-bce-s": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen+italics": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/sun-24": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.putty-m2": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen-bce.linux": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/sun-48": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/sun-il": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen-bce": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.xterm-256color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen-256color-s": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.mlterm": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.vte-256color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.putty-256color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen-bce.mrxvt": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.Eterm": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen-s": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.teraterm": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen-bce.Eterm": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.mrxvt": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen-16color-bce": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/sun-s": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.minitel1b-80": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.linux-m1": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/sun-1": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/sun-color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen-256color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen+fkeys": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen-bce.konsole": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/sun+sl": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/s/screen.minitel1": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi+idl1": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi+idc": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/apple-soroc": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/apple-videx2": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/apple-vm80": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/apple-videx3": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi+pp": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi+idl": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi+csr": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi-generic": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi+sgr": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi+cup": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi-emx": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi+sgrbold": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi+sgrul": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi+sgrso": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi+rca2": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi-color-2-emx": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi-color-3-emx": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi-mtabs": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi+sgrdim": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/apple-uterm-vb": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/apple-ae": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi+erase": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/apple-uterm": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi+rep": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi+idc1": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi+tabs": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi+local1": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi+rca": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi-mini": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi+enq": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi-nt": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi-mr": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi.sys": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi.sys-old": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/apple-videx": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi.sysk": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/apple-80": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi+inittabs": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi+local": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi-m": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/a/ansi+arrows": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/m/mach-gnu-color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/m/mach-gnu": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/m/mach-color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/m/mach": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/m/mach-bold": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/c/cons25-m": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/c/cons25-debian": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/c/cons25": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/c/cygwin": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/d/dumb": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/d/dumb-emacs-ansi": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt102": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt100-putty": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt100-nav-w": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt220+pcedit": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt100-s": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt102-w": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt102-nsgr": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt220+keypad": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt100+4bsd": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt220": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt100-vb": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt220+vtedit": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt220-nam": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt100+enq": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt220-w": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt102+enq": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt52-basic": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt220-8bit": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt220+cvis": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt100+fnkeys": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt100-w": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt52": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt100": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt100-w-nam": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt52+keypad": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt100+pfkeys": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt100-nav": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt220-base": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt220-old": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt100+keypad": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt100-s-bot": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/v/vt220+cvis8": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-256color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+r6f2": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+x10mouse": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+osc104": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-16color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-xf86-v40": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+direct256": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+direct2": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+88color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+pce2": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+app": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-8bit": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-xi": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+pcc0": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-x11hilite": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+pcf2": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+keypad": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+noapp": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-basic": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+meta": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+x11mouse": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+pcc1": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-r6": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-88color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+tmux2": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-direct2": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-utf8": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+x11hilite": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-direct16": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+alt+title": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+direct": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-xf86-v333": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-xfree86": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-vt220": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-hp": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-new": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-noapp": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+pc+edit": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-1003": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+sl-twm": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+sm+1003": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-pcolor": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-direct256": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+sm+1002": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+sm+1005": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-1005": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+nopcfkeys": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-direct": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-1002": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-sco": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+256setaf": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+vt+edit": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+kbs": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-x11mouse": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-xf86-v43": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-xf86-v44": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+pcc3": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-24": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-old": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-x10mouse": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+pcf0": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+nofkeys": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+256color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+256color2": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-r5": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+titlestack": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+pcc2": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-mono": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+pcfkeys": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+sl": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+edit": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-sun": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-bold": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+direct16": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+tmux": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-nic": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-vt52": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-xf86-v32": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+sm+1006": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+indirect": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+88color2": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-1006": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+alt1049": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm-xf86-v33": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/x/xterm+noalt": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/e/Eterm-88color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/e/eterm": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/e/Eterm-256color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/k/konsole-vt100": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/k/konsole-direct": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/k/konsole-base": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/k/konsole-vt420pc": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/k/konsole": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/k/konsole-solaris": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/k/konsole-linux": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/k/konsole-16color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/k/konsole+pcfkeys": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/k/konsole-xf3x": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/k/konsole-256color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/k/konsole-xf4x": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/l/linux+sfkeys": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/l/linux-m2": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/l/linux-lat": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/l/linux-koi8r": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/l/linux-s": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/l/linux+decid": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/l/linux-16color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/l/linux-vt": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/l/linux-basic": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/l/linux": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/l/linux-m1": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/l/linux-c-nc": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/l/linux-m1b": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/l/linux-c": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/l/linux-m": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/l/linux-nic": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/l/linux-koi8": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/pcansi-43-m": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/putty+keypad": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/putty-vt100": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/putty": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/putty+fnkeys+xterm": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/pcansi-43": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/pcansi-33": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/putty+fnkeys+vt400": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/pcansi-25-m": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/pcansi-m": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/putty-m1": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/putty+fnkeys": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/putty-256color": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/putty+fnkeys+vt100": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/putty-sco": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/putty+fnkeys+esc": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/putty-m1b": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/pcansi": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/putty-noapp": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/putty+fnkeys+linux": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/pcansi-25": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/putty+fnkeys+sco": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/putty-screen": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/putty-m2": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/pcansi-33-m": {
+    "mode": "0o644"
+  },
+  "usr/share/terminfo/p/putty+screen": {
+    "mode": "0o644"
+  }
+}

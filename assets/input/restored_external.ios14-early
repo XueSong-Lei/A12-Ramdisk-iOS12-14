@@ -1,0 +1,9 @@
+#!/bin/bash
+# Launchd calls this before the untouched restored_external binary on iOS 14.
+# The helper always returns, including after a bounded Data-unlock failure, so
+# SSH remains reachable for logs and diagnosis.
+PATH=/usr/bin:/bin:/usr/sbin:/sbin
+export PATH
+
+/bin/bash /usr/bin/mount_filesystems
+exec /usr/local/bin/restored_external

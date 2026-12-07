@@ -1,0 +1,4 @@
+#!/bin/bash
+echo "XR12 backup ramdisk: automatic NAND mounting and installer actions are disabled."
+echo "Connect with SSH first; inspect the partition layout before mounting anything."
+exit 0

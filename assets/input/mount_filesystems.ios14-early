@@ -1,0 +1,236 @@
+#!/bin/bash
+# A12-family / iOS 14 RestoreRamDisk early Data-unlock path.
+#
+# This runs before restored_external starts Dropbear.  A late SEP load from an
+# interactive SSH session can reset an A12 device, while the original A12
+# RestoreRamDisk flow completed Gigalocker, the active Preboot SEP load, and
+# the one bounded Data mount in this earlier launchd phase.  The builder
+# substitutes exactly one selected product identifier below; it is a board
+# identity guard, not an ECID binding.
+#
+# No NVRAM, erase, restore service, System-volume write, or user-file action
+# appears here.  xART is the one normal persistent write required by
+# Gigalocker.  A failure is recorded there after xART becomes writable and
+# the helper exits successfully so SSH remains available for diagnosis.
+PATH=/usr/bin:/bin:/usr/sbin:/sbin
+export PATH
+LC_ALL=C
+export LC_ALL
+
+expected_machine='__A12_RAMDISK_EXPECTED_MACHINE__'
+
+finish() {
+    echo A12RD_EARLY_END
+    exit 0
+}
+
+fail() {
+    printf 'A12RD_EARLY_FAILURE:%s\n' "$1"
+    finish
+}
+
+mounted_line() {
+    device=$1
+    point=$2
+    mounts=$(/sbin/mount) || return 1
+    by_point=$(printf '%s\n' "$mounts" | /usr/bin/grep -F " on $point (apfs,")
+    by_device=$(printf '%s\n' "$mounts" | /usr/bin/grep -F "$device on ")
+    [ -n "$by_point" ] && [ "$by_point" = "$by_device" ] || return 1
+    case "$by_point" in "$device on $point (apfs,"*) printf '%s\n' "$by_point" ;; *) return 1 ;; esac
+}
+
+mount_conflict() {
+    device=$1
+    point=$2
+    mounts=$(/sbin/mount) || return 0
+    by_point=$(printf '%s\n' "$mounts" | /usr/bin/grep -F " on $point (")
+    by_device=$(printf '%s\n' "$mounts" | /usr/bin/grep -F "$device on ")
+    [ -n "$by_point" ] || [ -n "$by_device" ] || return 1
+    [ -n "$by_point" ] && [ "$by_point" = "$by_device" ] || return 0
+    case "$by_point" in "$device on $point (apfs,"*) return 1 ;; *) return 0 ;; esac
+}
+
+empty_mountpoint() {
+    point=$1
+    [ -d "$point" ] && [ ! -L "$point" ] || return 1
+    entries=$(/bin/ls -A "$point" 2>/dev/null) || return 1
+    [ -z "$entries" ]
+}
+
+activate_xart_log() {
+    # The HFS root is read-only.  This is the bounded diagnostic record for a
+    # normal Gigalocker xART transaction, not a phone-identity record.
+    log=/mnt7/.a12-ios14-early.log
+    if (: > "$log") 2>/dev/null; then
+        exec >>"$log" 2>&1
+        echo A12RD_EARLY_LOG_STORE:xART
+        echo A12RD_EARLY_BEGIN
+    else
+        echo A12RD_EARLY_LOG_UNAVAILABLE
+    fi
+}
+
+data=''
+preboot=''
+xart=''
+duplicate=0
+scan_roles() {
+    data=''
+    preboot=''
+    xart=''
+    duplicate=0
+    number=1
+    while [ "$number" -le 32 ]; do
+        device="/dev/disk0s1s$number"
+        if [ -b "$device" ]; then
+            label=$("$APFS" -p "$device" 2>/dev/null)
+            case "$label" in
+                Data) [ -z "$data" ] || duplicate=1; data=$device ;;
+                Preboot) [ -z "$preboot" ] || duplicate=1; preboot=$device ;;
+                xART) [ -z "$xart" ] || duplicate=1; xart=$device ;;
+            esac
+        fi
+        number=$((number + 1))
+    done
+}
+
+echo A12RD_EARLY_BEGIN
+[ "$(/usr/bin/id -u)" = 0 ] || fail identity_uid
+[ "$(/usr/bin/uname -m)" = "$expected_machine" ] || fail identity_model
+case "$(/usr/bin/sw_vers -productVersion 2>/dev/null)" in 14.*) ;; *) fail ramdisk_version ;; esac
+APFS=/System/Library/Filesystems/apfs.fs/apfs.util
+[ -x "$APFS" ] && [ -x /usr/libexec/seputil ] && [ -x /sbin/mount_apfs ] || fail tools_missing
+
+attempt=0
+while [ "$attempt" -lt 45 ]; do
+    scan_roles
+    if [ "$duplicate" = 0 ] && [ -n "$data" ] && [ -n "$preboot" ] && [ -n "$xart" ] && \
+       [ "$data" != "$preboot" ] && [ "$data" != "$xart" ] && [ "$preboot" != "$xart" ]; then
+        break
+    fi
+    /bin/sleep 1
+    attempt=$((attempt + 1))
+done
+[ "$duplicate" = 0 ] && [ -n "$data" ] && [ -n "$preboot" ] && [ -n "$xart" ] || fail apfs_roles_not_ready
+printf 'A12RD_EARLY_ROLES:Data=%s,Preboot=%s,xART=%s\n' "$data" "$preboot" "$xart"
+
+# Preboot supplies the active installation's SEP and remains read-only.
+if mount_conflict "$preboot" /mnt6; then fail preboot_mount_conflict; fi
+line=$(mounted_line "$preboot" /mnt6 || true)
+if [ -n "$line" ]; then
+    case "$line" in *read-only*) ;; *) fail preboot_not_readonly ;; esac
+else
+    empty_mountpoint /mnt6 || fail preboot_mountpoint_not_empty
+    echo A12RD_EARLY_PREBOOT_MOUNT_BEGIN
+    /sbin/mount_apfs -o rdonly "$preboot" /mnt6
+    rc=$?
+    printf 'A12RD_EARLY_PREBOOT_MOUNT_EXIT:%s\n' "$rc"
+    [ "$rc" = 0 ] || fail preboot_mount_failed
+    line=$(mounted_line "$preboot" /mnt6 || true)
+    case "$line" in *read-only*) ;; *) fail preboot_mount_not_confirmed ;; esac
+fi
+
+# Gigalocker requires the verified xART volume read-write.  Do not detach an
+# unknown mapping; a matching existing writable mount is reused.
+if mount_conflict "$xart" /mnt7; then fail xart_mount_conflict; fi
+line=$(mounted_line "$xart" /mnt7 || true)
+if [ -n "$line" ]; then
+    case "$line" in
+        *read-only*)
+            echo A12RD_EARLY_XART_UNMOUNT_READONLY_BEGIN
+            /sbin/umount /mnt7
+            rc=$?
+            printf 'A12RD_EARLY_XART_UNMOUNT_EXIT:%s\n' "$rc"
+            [ "$rc" = 0 ] || fail xart_unmount_failed
+            if mount_conflict "$xart" /mnt7; then fail xart_mount_conflict; fi
+            line=$(mounted_line "$xart" /mnt7 || true)
+            [ -z "$line" ] || fail xart_still_mounted
+            empty_mountpoint /mnt7 || fail xart_mountpoint_not_empty
+            ;;
+        *) : ;;
+    esac
+else
+    empty_mountpoint /mnt7 || fail xart_mountpoint_not_empty
+fi
+line=$(mounted_line "$xart" /mnt7 || true)
+if [ -z "$line" ]; then
+    echo A12RD_EARLY_XART_RW_MOUNT_BEGIN
+    /sbin/mount_apfs -R "$xart" /mnt7
+    rc=$?
+    printf 'A12RD_EARLY_XART_RW_MOUNT_EXIT:%s\n' "$rc"
+    [ "$rc" = 0 ] || fail xart_mount_failed
+    line=$(mounted_line "$xart" /mnt7 || true)
+fi
+case "$line" in "$xart on /mnt7 (apfs,"*) ;; *) fail xart_mount_not_confirmed ;; esac
+case "$line" in *read-only*) fail xart_not_writable ;; esac
+echo A12RD_EARLY_XART_RW_CONFIRMED
+activate_xart_log
+
+[ -f /mnt6/active ] && [ ! -L /mnt6/active ] || fail active_record_missing
+active=$(/bin/cat /mnt6/active 2>/dev/null)
+length=${#active}
+case "$active" in ''|*[!0123456789abcdefABCDEF-]*) fail active_record_invalid ;; esac
+[ "$length" -ge 8 ] && [ "$length" -le 256 ] || fail active_record_length
+sep=/mnt6/$active/usr/standalone/firmware/sep-firmware.img4
+[ -f "$sep" ] && [ ! -L "$sep" ] && [ -s "$sep" ] || fail preboot_sep_missing
+printf 'A12RD_EARLY_SEP_PATH:%s\n' "$sep"
+
+echo A12RD_EARLY_GIGALOCKER_BEGIN
+/usr/libexec/seputil --gigalocker-init
+rc=$?
+printf 'A12RD_EARLY_GIGALOCKER_EXIT:%s\n' "$rc"
+[ "$rc" = 0 ] || fail gigalocker_failed
+
+# This is intentionally the only active-Preboot SEP load.  It runs before
+# Dropbear; option 3 only observes the outcome and never repeats it late.
+echo A12RD_EARLY_SEP_LOAD_BEGIN
+/usr/libexec/seputil --load "$sep"
+rc=$?
+printf 'A12RD_EARLY_SEP_LOAD_EXIT:%s\n' "$rc"
+[ "$rc" = 0 ] || fail sep_load_failed
+
+ping_rc=1
+attempt=0
+echo A12RD_EARLY_SEP_PING_BEGIN
+while [ "$attempt" -lt 30 ]; do
+    printf 'A12RD_EARLY_SEP_PING_TRY:%s\n' "$attempt"
+    /usr/libexec/seputil --ping
+    ping_rc=$?
+    [ "$ping_rc" = 0 ] && break
+    /bin/sleep 1
+    attempt=$((attempt + 1))
+done
+printf 'A12RD_EARLY_SEP_PING_EXIT:%s\n' "$ping_rc"
+[ "$ping_rc" = 0 ] || fail sep_not_ready
+
+if mount_conflict "$data" /mnt2; then fail data_mount_conflict; fi
+line=$(mounted_line "$data" /mnt2 || true)
+if [ -n "$line" ]; then
+    case "$line" in *read-only*) fail data_already_readonly ;; esac
+else
+    empty_mountpoint /mnt2 || fail data_mountpoint_not_empty
+    echo A12RD_EARLY_DATA_RW_MOUNT_BEGIN:30
+    /sbin/mount_apfs -R "$data" /mnt2 &
+    mount_pid=$!
+    waited=0
+    while /bin/kill -0 "$mount_pid" 2>/dev/null && [ "$waited" -lt 30 ]; do
+        /bin/sleep 1
+        waited=$((waited + 1))
+    done
+    if /bin/kill -0 "$mount_pid" 2>/dev/null; then
+        echo A12RD_EARLY_DATA_RW_MOUNT_TIMEOUT:30
+        /bin/kill -TERM "$mount_pid" 2>/dev/null
+        /bin/sleep 2
+        /bin/kill -0 "$mount_pid" 2>/dev/null && printf 'A12RD_EARLY_DATA_RW_MOUNT_STILL_RUNNING:%s\n' "$mount_pid"
+        fail data_mount_timeout
+    fi
+    wait "$mount_pid"
+    rc=$?
+    printf 'A12RD_EARLY_DATA_RW_MOUNT_EXIT:%s\n' "$rc"
+    [ "$rc" = 0 ] || fail data_mount_failed
+    line=$(mounted_line "$data" /mnt2 || true)
+fi
+case "$line" in "$data on /mnt2 (apfs,"*) ;; *) fail data_mount_not_confirmed ;; esac
+case "$line" in *read-only*) fail data_not_writable ;; esac
+echo A12RD_EARLY_DATA_RW_CONFIRMED
+finish
