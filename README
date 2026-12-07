@@ -1,23 +1,21 @@
-<div align="center">
+<h1 align="center">A12-Ramdisk</h1>
 
-# A12-Ramdisk
+<p align="center"><strong>A12 系列 iPhone / iPad SSH Ramdisk 制作与启动工具</strong></p>
 
-**A12 系列 iPhone / iPad SSH Ramdisk 制作与启动工具**
+<p align="center">面向 x86 macOS · 共享工具资源 · 按机型独立管理构建与运行状态</p>
 
-面向 **x86 macOS** · 共享工具资源 · 按机型独立管理构建与运行状态
-
-<p>
-  <img alt="Platform: macOS x86_64" src="https://img.shields.io/badge/Platform-macOS%20x86__64-20232A?style=flat-square&logo=apple&logoColor=white" />
+<p align="center">
+  <img alt="Platform: macOS x86_64" src="https://img.shields.io/badge/Platform-macOS%20x86__64-20232A?style=flat-square&amp;logo=apple&amp;logoColor=white" />
   <img alt="Chip: A12 / T8020" src="https://img.shields.io/badge/Chip-A12%20%2F%20T8020-2875B9?style=flat-square" />
   <img alt="iOS: 12–14" src="https://img.shields.io/badge/iOS-12%20%E2%80%93%2014-9064CC?style=flat-square" />
   <img alt="Firmware: Restore IPSW" src="https://img.shields.io/badge/Firmware-Restore%20IPSW-3B8B75?style=flat-square" />
 </p>
 
-<img src="./effect.png" alt="A12-Ramdisk 设备展示：iPhone 密码界面与蓝色 iPhone XR" width="960" />
+<p align="center">
+  <img src="./effect.png" alt="A12-Ramdisk 设备展示：iPhone 密码界面与蓝色 iPhone XR" width="960" />
+</p>
 
-<sub>仅适用于仍运行 iOS 12.0–14.8.1 的、下述支持范围内的设备。</sub>
-
-</div>
+<p align="center"><sub>仅适用于仍运行 iOS 12.0–14.8.1 的、下述支持范围内的设备。</sub></p>
 
 ---
 
@@ -141,6 +139,4 @@ devices/
 
 ---
 
-<div align="center">
-  <sub>A12-Ramdisk · A12 / T8020 · iOS 12–14 · x86 macOS</sub>
-</div>
+<p align="center"><sub>A12-Ramdisk · A12 / T8020 · iOS 12–14 · x86 macOS</sub></p>
