@@ -21,7 +21,9 @@
 
 ## 项目简介
 
-**A12-Ramdisk** 用于在 **x86 macOS** 上，为特定 A12（T8020）设备制作并启动 SSH Ramdisk。工具采用共享工具资源，并按机型动态建立状态目录，避免在不同设备间混用启动文件。
+**A12-Ramdisk** 用于在 **x86 macOS** 上，为 A12（T8020）设备制作并启动 SSH Ramdisk。工具采用共享工具资源，并按机型动态建立状态目录，避免在不同设备间混用启动文件。
+
+
 
 - **固件来源明确**：仅从用户本次选择的 **Restore IPSW** 提取所需固件组件。
 - **机型严格匹配**：启动前检查产品代码、板型代码、CPID / BDID 及全部实际生成的组件。
@@ -30,16 +32,25 @@
 
 ## 支持设备
 
-| 芯片 / CPID | 设备 | 产品代码 |
-| :--- | :--- | :--- |
-| A12 / T8020 | iPhone XR | — |
-| A12 / T8020 | iPhone XS | — |
-| A12 / T8020 | iPhone XS Max（两种型号） | `iPhone11,4` / `iPhone11,6` |
-| A12 / T8020 | iPad mini 5 | — |
-| A12 / T8020 | iPad Air 3 | — |
-| A12 / T8020 | iPad 第 8 代 | — |
+| 设备 | 产品代码 |
+| :--- | :--- |
+| iPhone XR | — |
+| iPhone XS | — |
+| iPhone XS Max | `iPhone11,4` / `iPhone11,6` |
+| iPad mini 5 | — |
+| iPad Air 3 | — |
+| iPad 第 8 代 | — |
 
 > **系统范围：**仅涵盖至今仍运行 **iOS 12.0–14.8.1** 的上述 iPhone 与 iPad。请选择与实际设备一致的产品代码、板型代码及固件版本。
+
+
+## 使用场景
+#如果你的A12设备忘记密码，且想保留旧版操作系统，请使用他制作对应版本的启动盘，工具会帮你挂载可读写的Data分区，你需要手动拉取/FairPlay,wireless,activation_records,得到必要的文件后使用"E"清除数据，随后在设备"Hello"时，通过3UTools把文件放在/var/mobile/Media中，回到之前制作的Ramdisk版本，利用mnt2下文件可以移动的特性送回原本的文件夹，重启，设备会以为自己被激活，允许你通过设置向导了
+对于只有"Hello"的设备，或许你可以修改MobileGestalt来骗过设备
+
+#如果你使用[新太极激活工具]处理iOS14，设置向导会异常设置导致频繁唤起，这款工具能解决它
+
+#iOS15以上请使用ICH-Ramdisk的宽容改版/分支
 
 ## 快速开始
 
@@ -107,9 +118,9 @@ SSH Ramdisk 启动后，按 **`3`** 执行挂载：
 
 | 系统版本 | 构建与启动策略 |
 | :--- | :--- |
-| **iOS 12** | 保留此前已验证的 **DeviceTree → Ramdisk** 旧顺序。 |
-| **iOS 13** | 使用非持久的 `setenvnp`，并执行完整的阶段等待。 |
-| **iOS 14** | 根据 **iBEC 的实际结构**选择补丁，不按具体机型或构建号分支；固定 iBoot 启动参数路径、固件优先顺序，并逐项确认 iBoot 控制台响应。SSH 出现前完成一次 **xART / Gigalocker / Preboot SEP / Data 解锁流程**；绝不执行 `saveenv`。 |
+| **iOS 12** | 保留已验证的 **DeviceTree → Ramdisk** 旧顺序。 |
+| **iOS 13** | 使用非持久的 `setenvnp`，并执行完整的阶段等待。 (没有对应版本的设备，大概率失败)|
+| **iOS 14** | 根据 **iBEC 的实际结构**选择补丁，不按具体机型或构建号分支；固定 iBoot 启动参数路径、固件优先顺序，并逐项确认 iBoot 控制台响应。SSH 出现前完成一次 **xART / Gigalocker / Preboot SEP / Data 解锁流程**；不执行 `saveenv`。 |
 
 iOS 14 的 Data 解锁会在启动前读取**活动 Preboot** 中的 SEP；流程**不比较或拦截**已安装版本与所选构建的差异。
 
@@ -139,4 +150,4 @@ devices/
 
 ---
 
-<p align="center"><sub>A12-Ramdisk · A12 / T8020 · iOS 12–14 · x86 macOS</sub></p>
+<p align="center"><sub>A12-Ramdisk · iOS 12–14 · x86 macOS · GPT 5.6-Terra</sub></p>
